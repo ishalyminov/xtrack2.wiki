@@ -19,3 +19,5 @@ After that, chopped dialogs are in the `dstc5_chopped`, 1 subfolder for each top
 
 ### 3. Building xtrack2 datasets
 `python -m build_data_dstc45 --dialogs_folder data/dstc5_chopped --builder_type baseline`
+
+The result datasets are in the `data/xtrack` folder. Datasets are split by topics and independent, aimed at learning separate tracker models for each topic.

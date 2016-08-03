@@ -24,6 +24,6 @@ The result datasets are in the `data/xtrack` folder. Datasets are split by topic
 
 ## Model training
 
-`python -m xtrack2 --mb_size=16 --lr=0.1 --opt_type=sgd --p_drop=0.01 --n_cells=100 --n_epochs=100 data/xtrack/e2_tagged_dstc45_FOOD --ontology dstc5_scripts/config/ontology_dstc5.json --model baseline`
+`python -m xtrack2 --mb_size=16 --lr=0.1 --opt_type=sgd --p_drop=0.01 --n_cells=100 --n_epochs=100 data/xtrack/e2_tagged_dstc45_FOOD --model baseline`
  
 -- that will train a tracker model for the __FOOD__ topic.

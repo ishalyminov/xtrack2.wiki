@@ -1,1 +1,1 @@
-Welcome to the xtrack2 wiki!
+[Usage](/ishalyminov/xtrack2/wiki/Usage)

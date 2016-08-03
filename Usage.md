@@ -17,4 +17,5 @@ xtrack2
 
 After that, chopped dialogs are in the `dstc5_chopped`, 1 subfolder for each topic from the ontology.
 
-### 3. building
+### 3. Building xtrack2 datasets
+`python -m build_data_dstc45 --dialogs_folder data/dstc5_chopped --builder_type baseline`

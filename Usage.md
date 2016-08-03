@@ -7,4 +7,4 @@ xtrack2
 
 ## Data preparation
 
-python -m chop_dstc45_dialogs data/dstc5 dstc5_scripts/config data/dstc5_chopped
+`python -m chop_dstc45_dialogs data/dstc5 dstc5_scripts/config data/dstc5_chopped`

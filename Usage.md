@@ -21,3 +21,9 @@ After that, chopped dialogs are in the `dstc5_chopped`, 1 subfolder for each top
 `python -m build_data_dstc45 --dialogs_folder data/dstc5_chopped --builder_type baseline`
 
 The result datasets are in the `data/xtrack` folder. Datasets are split by topics and independent, aimed at learning separate tracker models for each topic.
+
+## Model training
+
+`python -m xtrack2 --mb_size=16 --lr=0.1 --opt_type=sgd --p_drop=0.01 --n_cells=100 --n_epochs=100 data/xtrack/e2_tagged_dstc45_FOOD --ontology dstc5_scripts/config/ontology_dstc5.json --model baseline`
+ 
+-- that will train a tracker model for the __FOOD__ topic.

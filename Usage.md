@@ -5,6 +5,16 @@ xtrack2
   - `dstc5` = dstc5/data
 * `dstc5_scripts` =dstc5/scripts
 
-## Data preparation
+## DSTC5 Data preparation
 
-`python -m chop_dstc45_dialogs data/dstc5 dstc5_scripts/config data/dstc5_chopped`
+### 1. Translating dialogs using baseline technique
+
+`python -m translate_dialogs --input_dir data/dstc5 --output_dir data/dstc5_translated`
+ 
+### 2. Chopping large dialogs into small parts
+
+`python -m chop_dstc45_dialogs --dialogs_folder data/dstc5_translated --ontology dstc5_scripts/config/ontology_dstc5.json`
+
+After that, chopped dialogs are in the `dstc5_chopped`, 1 subfolder for each topic from the ontology.
+
+### 3. building

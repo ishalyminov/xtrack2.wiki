@@ -24,6 +24,7 @@ The result datasets are in the `data/xtrack` folder. Datasets are split by topic
 
 ## Model training
 
-`python -m xtrack2 --mb_size=16 --lr=0.1 --opt_type=sgd --p_drop=0.01 --n_cells=100 --n_epochs=100 data/xtrack/e2_tagged_dstc45_FOOD --model baseline`
+`python -m xtrack2 data/xtrack/e2_tagged_dstc45_ACCOMODATION`
  
--- that will train a tracker model for the __FOOD__ topic.
+-- that will train a tracker model for the __ACCOMMODATION__ topic.
+Note that all the neural net parameters will be obtained from the `model_config/<your_model>.json`. Default model type is baseline.

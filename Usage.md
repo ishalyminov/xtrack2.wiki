@@ -32,7 +32,7 @@ Note that all the neural net parameters will be obtained from the `model_config/
 A separate tracking model has to be trained for each topic in the ontology.
 
 ## Tracking
-```python -m dstc_tracker \
+```python -m dstc_tracker
   --dataset dstc45_dev
   --data_file data/xtrack/e2_tagged_dstc45_ACCOMMODATION/dev.json
   --output_file dstc45_dev_ACCOMMODATION.out
@@ -41,4 +41,8 @@ A separate tracking model has to be trained for each topic in the ontology.
 -- will output tracking for the __dstc45_dev__ dataset. In order to get the maximum possible quality, one needs to get separate track files for the same dataset but from each topic-specific tracker.
 
 After that, the final result will be obtained after merging topic-specific results:
-`python -m merge_topic_results --dialogs_folder data/dstc5_translated --chopped_dialogs_folder data/dstc5_chopped --dataset_name dstc5_test --trackfiles_to_merge "dstc5_test_FOOD.out,dstc5_test_ATTRACTION.out,...`
+`python -m merge_topic_results
+  --dialogs_folder data/dstc5_translated
+  --chopped_dialogs_folder data/dstc5_chopped
+  --dataset_name dstc5_test
+  --trackfiles_to_merge "dstc5_test_FOOD.out,dstc5_test_ATTRACTION.out,..."`

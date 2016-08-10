@@ -32,8 +32,7 @@ Note that all the neural net parameters will be obtained from the `model_config/
 A separate tracking model has to be trained for each topic in the ontology.
 
 ## Tracking
-```python -m dstc_tracker
-
+```python -m dstc_tracker \
   --dataset dstc45_dev
   --data_file data/xtrack/e2_tagged_dstc45_ACCOMMODATION/dev.json
   --output_file dstc45_dev_ACCOMMODATION.out
